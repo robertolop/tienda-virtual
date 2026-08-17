@@ -2,7 +2,7 @@
 
 Tienda en línea desarrollada en PHP con arquitectura **MVC propia**, sin framework. Incluye catálogo de productos, carrito de compras, proceso de pago con PayPal y un panel administrativo con control de roles y permisos.
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 **Tienda**
 - Catálogo con categorías, búsqueda y paginación
@@ -25,7 +25,7 @@ Tienda en línea desarrollada en PHP con arquitectura **MVC propia**, sin framew
 - MySQL 5.7 o superior
 - Node.js (opcional, solo para el atajo `npm run dev`)
 
-## 🚀 Instalación
+##  Instalación
 
 **1. Clonar el repositorio**
 ```bash

@@ -1,0 +1,10 @@
+{
+  "name": "tienda-virtual",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda Virtual - MVC en PHP. Servidor de desarrollo sin Apache.",
+  "scripts": {
+    "dev": "php -S localhost:8000 -t . router.php",
+    "start": "php -S localhost:8000 -t . router.php"
+  }
+}

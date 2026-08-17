@@ -1,0 +1,23 @@
+# Credenciales — NUNCA subir
+tienda_virtual/Config/env.php
+
+# Respaldos y temporales
+*.bak
+*.log
+*.tmp
+*~
+
+# Dependencias
+node_modules/
+vendor/
+
+# Sistema operativo / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# NOTA: Assets/images/uploads NO se ignora a proposito.
+# Ahi viven las imagenes de los productos que referencia db_tiendavirtual.sql;
+# si se ignoran, al clonar el repo el catalogo aparece sin fotos.
